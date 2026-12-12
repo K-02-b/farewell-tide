@@ -73,7 +73,7 @@ This repository contains C# scripts, serialized scenes, map data, configuration,
 
 ## Credits
 
-**Design** Shi&nbsp;Chenhao · **Code** Liu&nbsp;Guijiang<br>**Art** Hua&nbsp;Mengran, Xue&nbsp;Huiyu · **Animation** Qi&nbsp;Yaxuan
+**Design** Shi&nbsp;Chenhao · **Code** [K-02-b](https://github.com/K-02-b)<br>**Art** Hua&nbsp;Mengran, Xue&nbsp;Huiyu · **Animation** Qi&nbsp;Yaxuan
 
 AI tools assisted with programming, debugging, art iteration and testing. The AI-generated cover and the platform diagram were created for this guide. Neither is a screenshot of the game.
 
