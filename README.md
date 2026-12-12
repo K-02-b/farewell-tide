@@ -1,80 +1,80 @@
-[![再见潮汐 · Farewell, Tide — 乔西站在花丛中，望向海湾对岸的灯塔](docs/images/farewell-tide.webp)](https://k-02-b.itch.io/farewell-tide)
+[![Farewell, Tide · 再见潮汐 — Josh looks across a flower-lined bay toward the lighthouse](docs/images/farewell-tide.webp)](https://k-02-b.itch.io/farewell-tide)
 
 <p align="center">
-  <strong><a href="https://k-02-b.itch.io/farewell-tide#download">下载游戏</a></strong>
+  <strong><a href="https://k-02-b.itch.io/farewell-tide#download">Download</a></strong>
   ·
   <a href="https://itch.io/jam/game-off-2026/rate/5443570">Game Off 2026</a>
   ·
-  <a href="docs/README.en.md">English</a>
+  <a href="docs/README.zh-CN.md">中文</a>
 </p>
 
-> “乔西，你还记得这些花？”——华娜
+> “Josh, do you remember these flowers?” —&nbsp;Wanna
 
-窗边的花、桌上的饭菜、壁炉上的合照，都让乔西想起同一句残缺的话。
+The flowers by the window, the meal on the table, the photo on the mantel. Each brings back the same unfinished sentence.
 
-**《再见潮汐》** 是为 GitHub Game Off 2026 创作的 2D 叙事平台解谜游戏。你既是乔西，也是系统管理员。切换身份，穿过 **6 幕剧情** 和 **10 道试炼**，找回乔西与华娜的约定。故事有 **两种结局**。
+**Farewell, Tide** is a story-driven 2D puzzle platformer made for GitHub Game Off 2026. Switch between Josh and the system administrator to piece together a promise he made to Wanna. **Six acts** and **ten trials** lead to **two possible endings**.
 
-**Windows x64 · 简体中文**　从 [itch.io](https://k-02-b.itch.io/farewell-tide#download) 下载并完整解压，运行 `再见潮汐.exe`。
+**Windows x64 · Simplified Chinese**<br>Download the [ZIP from itch.io](https://k-02-b.itch.io/farewell-tide#download), extract the entire archive and run `再见潮汐.exe`.
 
-## 按下 Shift，切换身份
+## Switch roles with Shift
 
-在试炼中，先让乔西拾起一颗黄球。按 <kbd>Shift</kbd> 切换到管理员视角，时间随之放慢。用鼠标从左侧拖出一块平台，再按 <kbd>Shift</kbd> 切回乔西，跳上你刚铺好的路。
+In a trial, collect a yellow orb as Josh. Press <kbd>Shift</kbd> to slow time and enter administrator mode. Drag a platform from the panel on the left. Press <kbd>Shift</kbd> again to return to Josh, then jump onto the platform.
 
-![三种平台示意图。红台用于落脚，绿台可以高跳，紫台可以冲刺。](docs/images/platforms.svg)
+![Platform guide. Red gives you footing, green boosts your jump and purple lets you dash.](docs/images/platforms.svg)
 
 <p align="center">
-  <strong>红台</strong>落脚 · <strong>绿台</strong>高跳 <kbd>空格</kbd> · <strong>紫台</strong>冲刺 <kbd>V</kbd>
+  <strong>Stand</strong> · <strong>High jump</strong> <kbd>Space</kbd> · <strong>Dash</strong> <kbd>V</kbd>
 </p>
 
-每放置一块平台消耗一颗黄球。对准同色标记，平台会自动延长。你也可以另选落点，走自己的路线。
+Red platforms give you a foothold, green ones boost your jump and purple ones let you dash. Each orb powers one platform. Match its color to a marker to extend it, or choose your own route.
 
 <details>
-<summary><strong>操作速查</strong></summary>
+<summary><strong>Controls</strong></summary>
 
-| 操作 | 按键 |
+| Action | Input |
 | --- | --- |
-| 左右移动 | <kbd>A</kbd> / <kbd>D</kbd> 或 <kbd>←</kbd> / <kbd>→</kbd> |
-| 跳跃 | <kbd>空格</kbd>、<kbd>W</kbd> 或 <kbd>↑</kbd>，在绿台上跳得更高 |
-| 快速下落 | 在玩家视角按住 <kbd>S</kbd> 或 <kbd>↓</kbd> |
-| 冲刺 | 站在紫台上按 <kbd>V</kbd> |
-| 交互 | 靠近物品、人物或备份终端后按 <kbd>E</kbd> 或 <kbd>Enter</kbd> |
-| 推进对话 | 按 <kbd>空格</kbd> 继续，长按两秒快进 |
-| 放置平台 | <kbd>Shift</kbd> 切换视角，鼠标左键拖放，右键取消 |
-| 查看日志 | 拾取日志后按 <kbd>Tab</kbd> 打开，<kbd>空格</kbd> 翻页，<kbd>Esc</kbd> 关闭 |
-| 重试 | <kbd>R</kbd> 从当前试炼的起点重新开始 |
-| 暂停 | <kbd>Esc</kbd> 打开菜单，可选关、调整设置或退出 |
+| Move | <kbd>A</kbd> / <kbd>D</kbd> or <kbd>←</kbd> / <kbd>→</kbd> |
+| Jump | <kbd>Space</kbd>, <kbd>W</kbd> or <kbd>↑</kbd>. Jump higher on green platforms |
+| Fall faster | Hold <kbd>S</kbd> or <kbd>↓</kbd> in player mode |
+| Dash | Press <kbd>V</kbd> on a purple platform |
+| Interact | <kbd>E</kbd> or <kbd>Enter</kbd> near an object, a character or the backup terminal |
+| Dialogue | <kbd>Space</kbd> to advance. Hold for two seconds to fast-forward |
+| Build | <kbd>Shift</kbd> to switch views. Drag with the left mouse button. Right-click to cancel |
+| Journals | <kbd>Tab</kbd> to browse collected journals, <kbd>Space</kbd> to turn the page, <kbd>Esc</kbd> to close |
+| Restart | <kbd>R</kbd> to restart the current trial from the beginning |
+| Pause | <kbd>Esc</kbd> to select a stage, adjust settings or quit |
 
 </details>
 
 <details>
-<summary><strong>路线提示、存档与重玩</strong></summary>
+<summary><strong>Route hints, checkpoints and replays</strong></summary>
 
-- **路线提示**　在同一关失败三次后，按 <kbd>H</kbd> 查看参考路线。已解锁的提示图也可以在暂停菜单的「关卡选择」中回看。
-- **复活位置**　走到安全的固定砖台中央即可更新。跌落或碰到尖刺后，乔西会回到最近记录的落点。
-- **平台与能量**　拾取黄球后，在固定砖面上站稳，系统就会保存拾球那一刻的平台、黄球和能量状态。复活时恢复最近一次确认的记录。
-- **继续与重玩**　从标题画面进入会接续上一次的剧情场景或试炼存档。按 <kbd>Esc</kbd> 选择已解锁的幕或试炼，则会从该段开头重玩。
+- **Hints** — After three failed attempts in a trial, press <kbd>H</kbd> to see a suggested route. Revisit unlocked diagrams from the stage selection screen in the pause menu.
+- **Respawning** — Stand near the center of a safe, fixed brick platform to set a checkpoint. Falls and spikes send Josh back to the last recorded landing.
+- **Platforms and energy** — After picking up an orb, stand firmly on fixed bricks to confirm the pickup. Respawning restores the platforms, orbs and energy you had at the last confirmed pickup.
+- **Continuing a run** — The title screen resumes the last story scene or trial checkpoint. Select an unlocked act or trial from the <kbd>Esc</kbd> menu to replay it from the beginning.
 
 <details>
-<summary>第 4 关的跳跃提示</summary>
+<summary>Jump hint for trial 4</summary>
 
-从第一个绿台直接跳过前方带刺的砖台。在 2026 年 11 月 26 日的 Game Off 版本中，旧路线上的第三块平台可以跳过。
+Jump straight from the first green platform over the spiked ledge. The November 26, 2026 Game Off build skips the third platform from the old route.
 
 </details>
 </details>
 
-## Unity 源码
+## Unity source
 
-仓库包含 C# 脚本、场景、地图数据、配置、日志文本和 Noto Sans CJK SC 字体。原画、动画帧、图块、音乐及音效需另行取得。Windows 版已包含游玩所需的全部资源。
+This repository contains C# scripts, serialized scenes, map data, configuration, journal text and the Noto Sans CJK SC font. Artwork, animation frames, tiles, music and sound effects are distributed separately. The Windows build includes everything needed to play.
 
-1. 按[资源清单](ASSETS_REQUIRED.md)将团队授权的素材及原始 `.meta` 文件放回对应目录。
-2. 用 **Unity 2022.3.62f3c1** 打开仓库根目录，载入标题场景 [`00_Title.unity`](Assets/Scenes/Tide/00_Title.unity) 并运行。
+1. Follow the [asset checklist](ASSETS_REQUIRED.md) to restore the team-approved assets and their original Unity `.meta` files.
+2. Open the repository root in **Unity 2022.3.62f3c1**, load [`00_Title.unity`](Assets/Scenes/Tide/00_Title.unity) and press Play.
 
-[视角切换](Assets/Tide/Scripts/TideShiftView.cs) · [试炼](Assets/Tide/Scripts/TideTrial.cs) · [剧情进度](Assets/Tide/Scripts/TideCampaignProgress.cs) · [场景顺序](ProjectSettings/EditorBuildSettings.asset)
+[View switching](Assets/Tide/Scripts/TideShiftView.cs) · [Platforms and trials](Assets/Tide/Scripts/TideTrial.cs) · [Campaign progress](Assets/Tide/Scripts/TideCampaignProgress.cs) · [Scene order](ProjectSettings/EditorBuildSettings.asset)
 
-## 制作团队
+## Credits
 
-**策划** 石晨皓　·　**程序** 刘桂江<br>**美术** 华梦冉、薛卉宇　·　**动画** 齐雅璇
+**Design** Shi&nbsp;Chenhao · **Code** Liu&nbsp;Guijiang<br>**Art** Hua&nbsp;Mengran, Xue&nbsp;Huiyu · **Animation** Qi&nbsp;Yaxuan
 
-AI 工具辅助了代码实现与调试、美术迭代和测试。本页的封面插画由 AI 生成，平台示意图用于说明玩法。两者均非游戏截图。
+AI tools assisted with programming, debugging, art iteration and testing. The AI-generated cover and the platform diagram were created for this guide. Neither is a screenshot of the game.
 
-各创作者保留各自作品的权利。[Noto 字体许可（SIL OFL）](Assets/Tide/LICENSE-NotoSansSC-OFL.txt)和 [Kenney UI 素材许可（CC0）](Assets/Tide/License-Kenney.txt)仅适用于各自的资源。
+Contributors retain their respective rights. The [Noto font license (SIL OFL)](Assets/Tide/LICENSE-NotoSansSC-OFL.txt) and [Kenney UI license (CC0)](Assets/Tide/License-Kenney.txt) apply only to their respective assets.
