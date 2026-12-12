@@ -73,7 +73,12 @@
 
 ## 制作团队
 
-**策划** 石晨皓　·　**程序** [K-02-b](https://github.com/K-02-b)<br>**美术** 华梦冉、薛卉宇　·　**动画** 齐雅璇
+<table>
+  <tr><th scope="row" width="112">游戏策划</th><td width="192">石晨皓</td></tr>
+  <tr><th scope="row">美术设计</th><td>华梦冉、薛卉宇</td></tr>
+  <tr><th scope="row">动画制作</th><td>齐雅璇</td></tr>
+  <tr><th scope="row">程序开发</th><td><a href="https://github.com/K-02-b">K-02-b</a></td></tr>
+</table>
 
 AI 工具辅助了代码实现与调试、美术迭代和测试。本页的封面插画由 AI 生成，平台示意图用于说明玩法。两者均非游戏截图。
 
